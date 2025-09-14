@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Georgia NA Meetings Map by County & Area</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" />
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            margin: 10px 0 0 0;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .map-container {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        #map {
+            height: 700px;
+            border-radius: 10px;
+            border: 2px solid #e0e0e0;
+        }
+
+        .controls {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .control-group label {
+            font-weight: 600;
+            color: #333;
+        }
+
+        select, button {
+            padding: 8px 12px;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+            font-size: 14px;
+        }
+
+        button {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+        }
+
+        .legend {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .legend h3 {
+            margin: 0 0 10px 0;
+            color: #333;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 5px 0;
+        }
+
+        .legend-color {
+            width: 20px;
+            height: 20px;
+            border-radius: 3px;
+            border: 1px solid #ccc;
+        }
+
+        .stats {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-top: 20px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 15px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 8px;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .stat-label {
+            color: #666;
+            margin-top: 5px;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+
+        .error {
+            background: #fee;
+            border: 1px solid #fcc;
+            color: #c66;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+
+        /* Popup styles */
+        .leaflet-popup-content {
+            margin: 10px;
+        }
+
+        .popup-title {
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .popup-info {
+            font-size: 14px;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Georgia NA Meetings Map</h1>
+            <p>Interactive map showing meeting locations by county, color-coded by Area</p>
+        </div>
+
+        <div class="map-container">
+            <div class="controls">
+                <div class="control-group">
+                    <label>Filter by Area:</label>
+                    <select id="areaFilter">
+                        <option value="all">All Areas</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label>View:</label>
+                    <select id="viewType">
+                        <option value="counties">Counties</option>
+                        <option value="meetings">Individual Meetings</option>
+                    </select>
+                </div>
+                <button onclick="loadMeetingData()">Refresh Data</button>
+            </div>
+            
+            <div id="loadingIndicator" class="loading">
+                <p>Loading meeting data...</p>
+            </div>
+            
+            <div id="errorMessage" class="error" style="display:none;"></div>
+            
+            <div id="map"></div>
+        </div>
+
+        <div class="legend">
+            <h3>Areas Legend</h3>
+            <div id="legendContent">
+                <p>Loading areas...</p>
+            </div>
+        </div>
+
+        <div class="stats">
+            <h3>Meeting Statistics</h3>
+            <div class="stats-grid" id="statsGrid">
+                <div class="stat-item">
+                    <div class="stat-number" id="totalMeetings">-</div>
+                    <div class="stat-label">Total Meetings</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="totalCounties">-</div>
+                    <div class="stat-label">Counties Served</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="totalAreas">-</div>
+                    <div class="stat-label">Service Areas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="totalServiceBodies">-</div>
+                    <div class="stat-label">Service Bodies</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+    <script>
+        // Global variables
+        let map;
+        let meetingsData = [];
+        let countyData = {};
+        let areaColors = {};
+        let currentMarkers = [];
+
+        // Georgia service body IDs
+        const georgiaServiceBodies = [57, 126, 74, 78, 61, 63, 64, 65, 69, 168, 72, 123, 76, 58, 59, 67, 75, 62, 66, 122, 77, 60, 73, 68, 70, 71];
+
+        // Color palette for areas
+        const colorPalette = [
+            '#FF6B6B', '#4ECDC4', '#45B7D1', '#96CEB4', '#FECA57',
+            '#FF9FF3', '#54A0FF', '#5F27CD', '#00D2D3', '#FF9F43',
+            '#FF6348', '#70A1FF', '#3742FA', '#2F3542', '#FF3838',
+            '#FF6B35', '#F8B500', '#6C5CE7', '#A29BFE', '#FD79A8'
+        ];
+
+        // Initialize map
+        function initMap() {
+            map = L.map('map').setView([32.7767, -83.4126], 7); // Center on Georgia
+
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                attribution: '© OpenStreetMap contributors'
+            }).addTo(map);
+        }
+
+        // Load meeting data from BMLT
+        async function loadMeetingData() {
+            const loadingIndicator = document.getElementById('loadingIndicator');
+            const errorMessage = document.getElementById('errorMessage');
+            
+            loadingIndicator.style.display = 'block';
+            errorMessage.style.display = 'none';
+            
+            try {
+                meetingsData = [];
+                let pageNum = 1;
+                let hasMoreData = true;
+
+                while (hasMoreData) {
+                    const serviceParams = georgiaServiceBodies.map(id => `services[]=${id}`).join('&');
+                    const url = `https://bmlt.sezf.org/main_server/client_interface/json/?switcher=GetSearchResults&recursive=1&${serviceParams}&page_size=200&page_num=${pageNum}`;
+                    
+                    const response = await fetch(url);
+                    const data = await response.json();
+                    
+                    if (data && data.length > 0) {
+                        meetingsData = meetingsData.concat(data);
+                        pageNum++;
+                        
+                        // Stop if we got less than 200 results (last page)
+                        if (data.length < 200) {
+                            hasMoreData = false;
+                        }
+                    } else {
+                        hasMoreData = false;
+                    }
+                }
+
+                console.log(`Loaded ${meetingsData.length} meetings`);
+                processData();
+                loadingIndicator.style.display = 'none';
+                
+            } catch (error) {
+                console.error('Error loading meeting data:', error);
+                errorMessage.textContent = `Error loading data: ${error.message}`;
+                errorMessage.style.display = 'block';
+                loadingIndicator.style.display = 'none';
+            }
+        }
+
+        // Process the loaded data
+        function processData() {
+            countyData = {};
+            areaColors = {};
+            const areas = new Set();
+            
+            // Process meetings and group by county
+            meetingsData.forEach(meeting => {
+                const county = meeting.location_sub_province?.trim();
+                const area = meeting.service_body_name?.trim();
+                
+                if (county && area && meeting.latitude && meeting.longitude) {
+                    if (!countyData[county]) {
+                        countyData[county] = {
+                            meetings: [],
+                            areas: new Set(),
+                            lat: 0,
+                            lng: 0
+                        };
+                    }
+                    
+                    countyData[county].meetings.push(meeting);
+                    countyData[county].areas.add(area);
+                    areas.add(area);
+                    
+                    // Calculate average lat/lng for county center
+                    const meetings = countyData[county].meetings;
+                    countyData[county].lat = meetings.reduce((sum, m) => sum + parseFloat(m.latitude), 0) / meetings.length;
+                    countyData[county].lng = meetings.reduce((sum, m) => sum + parseFloat(m.longitude), 0) / meetings.length;
+                }
+            });
+
+            // Assign colors to areas
+            const sortedAreas = Array.from(areas).sort();
+            sortedAreas.forEach((area, index) => {
+                areaColors[area] = colorPalette[index % colorPalette.length];
+            });
+
+            updateAreaFilter(sortedAreas);
+            updateLegend(sortedAreas);
+            updateStats();
+            updateMap();
+        }
+
+        // Update area filter dropdown
+        function updateAreaFilter(areas) {
+            const select = document.getElementById('areaFilter');
+            select.innerHTML = '<option value="all">All Areas</option>';
+            
+            areas.forEach(area => {
+                const option = document.createElement('option');
+                option.value = area;
+                option.textContent = area;
+                select.appendChild(option);
+            });
+        }
+
+        // Update legend
+        function updateLegend(areas) {
+            const legendContent = document.getElementById('legendContent');
+            legendContent.innerHTML = '';
+            
+            areas.forEach(area => {
+                const item = document.createElement('div');
+                item.className = 'legend-item';
+                item.innerHTML = `
+                    <div class="legend-color" style="background-color: ${areaColors[area]}"></div>
+                    <span>${area}</span>
+                `;
+                legendContent.appendChild(item);
+            });
+        }
+
+        // Update statistics
+        function updateStats() {
+            const totalMeetings = meetingsData.length;
+            const totalCounties = Object.keys(countyData).length;
+            const totalAreas = Object.keys(areaColors).length;
+            const totalServiceBodies = new Set(meetingsData.map(m => m.service_body_bigint)).size;
+
+            document.getElementById('totalMeetings').textContent = totalMeetings;
+            document.getElementById('totalCounties').textContent = totalCounties;
+            document.getElementById('totalAreas').textContent = totalAreas;
+            document.getElementById('totalServiceBodies').textContent = totalServiceBodies;
+        }
+
+        // Update map markers
+        function updateMap() {
+            // Clear existing markers
+            currentMarkers.forEach(marker => map.removeLayer(marker));
+            currentMarkers = [];
+
+            const selectedArea = document.getElementById('areaFilter').value;
+            const viewType = document.getElementById('viewType').value;
+
+            if (viewType === 'counties') {
+                // Show county-level markers
+                Object.entries(countyData).forEach(([county, data]) => {
+                    // Filter by area if selected
+                    if (selectedArea !== 'all' && !data.areas.has(selectedArea)) {
+                        return;
+                    }
+
+                    // Determine primary area (most meetings)
+                    const areaCount = {};
+                    data.meetings.forEach(meeting => {
+                        const area = meeting.service_body_name;
+                        areaCount[area] = (areaCount[area] || 0) + 1;
+                    });
+                    
+                    const primaryArea = Object.entries(areaCount)
+                        .sort(([,a], [,b]) => b - a)[0][0];
+
+                    const marker = L.circleMarker([data.lat, data.lng], {
+                        radius: Math.min(8 + Math.log(data.meetings.length) * 3, 25),
+                        fillColor: areaColors[primaryArea],
+                        color: '#fff',
+                        weight: 2,
+                        opacity: 1,
+                        fillOpacity: 0.7
+                    }).addTo(map);
+
+                    // Popup content
+                    const areasText = Array.from(data.areas).join(', ');
+                    marker.bindPopup(`
+                        <div class="popup-title">${county} County</div>
+                        <div class="popup-info">
+                            <strong>Meetings:</strong> ${data.meetings.length}<br>
+                            <strong>Primary Area:</strong> ${primaryArea}<br>
+                            <strong>All Areas:</strong> ${areasText}
+                        </div>
+                    `);
+
+                    currentMarkers.push(marker);
+                });
+            } else {
+                // Show individual meeting markers
+                meetingsData.forEach(meeting => {
+                    const area = meeting.service_body_name?.trim();
+                    
+                    // Filter by area if selected
+                    if (selectedArea !== 'all' && area !== selectedArea) {
+                        return;
+                    }
+
+                    if (meeting.latitude && meeting.longitude && area) {
+                        const marker = L.circleMarker([meeting.latitude, meeting.longitude], {
+                            radius: 6,
+                            fillColor: areaColors[area],
+                            color: '#fff',
+                            weight: 1,
+                            opacity: 1,
+                            fillOpacity: 0.8
+                        }).addTo(map);
+
+                        // Popup content
+                        marker.bindPopup(`
+                            <div class="popup-title">${meeting.meeting_name || 'Unnamed Meeting'}</div>
+                            <div class="popup-info">
+                                <strong>Area:</strong> ${area}<br>
+                                <strong>County:</strong> ${meeting.location_sub_province || 'Unknown'}<br>
+                                <strong>City:</strong> ${meeting.location_municipality || 'Unknown'}<br>
+                                <strong>Day:</strong> ${getDayName(meeting.weekday_tinyint)}<br>
+                                <strong>Time:</strong> ${meeting.start_time || 'Unknown'}
+                            </div>
+                        `);
+
+                        currentMarkers.push(marker);
+                    }
+                });
+            }
+        }
+
+        // Helper function to get day name
+        function getDayName(dayNum) {
+            const days = ['', 'Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+            return days[parseInt(dayNum)] || 'Unknown';
+        }
+
+        // Event listeners
+        document.getElementById('areaFilter').addEventListener('change', updateMap);
+        document.getElementById('viewType').addEventListener('change', updateMap);
+
+        // Initialize everything
+        initMap();
+        loadMeetingData();
+    </script>
+</body>
+</html>

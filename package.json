@@ -1,0 +1,16 @@
+{
+  "name": "georgia",
+  "version": "1.0.0",
+  "description": "",
+  "main": "ga.js",
+  "type": "module",
+  "scripts": {
+    "start": "node ga.js",
+    "map-data": "node map-data.js",
+    "serve-map": "node serve-map.js"
+  },
+  "private": true,
+  "dependencies": {
+    "bmlt-query-client": "^1.0.4"
+  }
+}

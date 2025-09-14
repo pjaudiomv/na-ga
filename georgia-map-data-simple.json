@@ -1,0 +1,1256 @@
+{
+  "counties": [
+    {
+      "county": "DeKalb",
+      "totalMeetings": 80,
+      "dominantArea": {
+        "name": "Midtown Atlanta Area",
+        "meetings": 60
+      },
+      "centerCoordinates": {
+        "lat": 33.76248422250002,
+        "lng": -84.29406493875004
+      },
+      "color": "#4ECDC4"
+    },
+    {
+      "county": "Fulton",
+      "totalMeetings": 80,
+      "dominantArea": {
+        "name": "West End Area",
+        "meetings": 52
+      },
+      "centerCoordinates": {
+        "lat": 33.85911716250003,
+        "lng": -84.69158738500002
+      },
+      "color": "#FFEAA7"
+    },
+    {
+      "county": "Chatham",
+      "totalMeetings": 37,
+      "dominantArea": {
+        "name": "Savannah Low Country Area",
+        "meetings": 19
+      },
+      "centerCoordinates": {
+        "lat": 32.06474563513513,
+        "lng": -81.10585429189187
+      },
+      "color": "#D7BDE2"
+    },
+    {
+      "county": "Gwinnett",
+      "totalMeetings": 28,
+      "dominantArea": {
+        "name": "East End Area",
+        "meetings": 21
+      },
+      "centerCoordinates": {
+        "lat": 33.89817309285715,
+        "lng": -84.02743199642858
+      },
+      "color": "#98D8C8"
+    },
+    {
+      "county": "(Unspecified County)",
+      "totalMeetings": 26,
+      "dominantArea": {
+        "name": "East End Area",
+        "meetings": 15
+      },
+      "centerCoordinates": {
+        "lat": 35.86276297983097,
+        "lng": -84.67318654915864
+      },
+      "color": "#98D8C8"
+    },
+    {
+      "county": "Cobb",
+      "totalMeetings": 26,
+      "dominantArea": {
+        "name": "Marietta Area",
+        "meetings": 24
+      },
+      "centerCoordinates": {
+        "lat": 33.920966553846156,
+        "lng": -84.53461413076921
+      },
+      "color": "#DDA0DD"
+    },
+    {
+      "county": "Laurens",
+      "totalMeetings": 24,
+      "dominantArea": {
+        "name": "Piedmont Area",
+        "meetings": 24
+      },
+      "centerCoordinates": {
+        "lat": 32.52917405416666,
+        "lng": -82.87157516250001
+      },
+      "color": "#F8C471"
+    },
+    {
+      "county": "Bibb",
+      "totalMeetings": 21,
+      "dominantArea": {
+        "name": "Piedmont Area",
+        "meetings": 21
+      },
+      "centerCoordinates": {
+        "lat": 32.827058228571424,
+        "lng": -83.65807454761904
+      },
+      "color": "#F8C471"
+    },
+    {
+      "county": "Clarke",
+      "totalMeetings": 18,
+      "dominantArea": {
+        "name": "Northeast Georgia Area",
+        "meetings": 18
+      },
+      "centerCoordinates": {
+        "lat": 33.97533198888888,
+        "lng": -83.37984078333335
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "Clayton",
+      "totalMeetings": 16,
+      "dominantArea": {
+        "name": "South Atlanta Area",
+        "meetings": 16
+      },
+      "centerCoordinates": {
+        "lat": 33.5568115125,
+        "lng": -84.38159117500001
+      },
+      "color": "#F1948A"
+    },
+    {
+      "county": "Muscogee",
+      "totalMeetings": 16,
+      "dominantArea": {
+        "name": "Chattahoochee/Flint River Area",
+        "meetings": 16
+      },
+      "centerCoordinates": {
+        "lat": 32.47070985,
+        "lng": -84.9682548125
+      },
+      "color": "#82E0AA"
+    },
+    {
+      "county": "Richmond",
+      "totalMeetings": 16,
+      "dominantArea": {
+        "name": "Central Savannah River Area",
+        "meetings": 15
+      },
+      "centerCoordinates": {
+        "lat": 33.44866301875,
+        "lng": -82.02057433750001
+      },
+      "color": "#F7DC6F"
+    },
+    {
+      "county": "Hall",
+      "totalMeetings": 14,
+      "dominantArea": {
+        "name": "Northeast Georgia Area",
+        "meetings": 14
+      },
+      "centerCoordinates": {
+        "lat": 34.32574649285716,
+        "lng": -83.83405545714287
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "Houston",
+      "totalMeetings": 13,
+      "dominantArea": {
+        "name": "Piedmont Area",
+        "meetings": 13
+      },
+      "centerCoordinates": {
+        "lat": 32.622933069230776,
+        "lng": -83.6563302076923
+      },
+      "color": "#F8C471"
+    },
+    {
+      "county": "Spalding",
+      "totalMeetings": 13,
+      "dominantArea": {
+        "name": "Southwest Atlanta Area",
+        "meetings": 13
+      },
+      "centerCoordinates": {
+        "lat": 33.24578796153847,
+        "lng": -84.26495031538462
+      },
+      "color": "#85C1E9"
+    },
+    {
+      "county": "Dougherty",
+      "totalMeetings": 12,
+      "dominantArea": {
+        "name": "South Georgia Area",
+        "meetings": 12
+      },
+      "centerCoordinates": {
+        "lat": 31.57913453333333,
+        "lng": -84.17602520833331
+      },
+      "color": "#BB8FCE"
+    },
+    {
+      "county": "Whitfield",
+      "totalMeetings": 12,
+      "dominantArea": {
+        "name": "Extreme Northern Area",
+        "meetings": 12
+      },
+      "centerCoordinates": {
+        "lat": 34.77106761666668,
+        "lng": -84.965230425
+      },
+      "color": "#FF6B6B"
+    },
+    {
+      "county": "Glynn",
+      "totalMeetings": 10,
+      "dominantArea": {
+        "name": "Coastal Area",
+        "meetings": 10
+      },
+      "centerCoordinates": {
+        "lat": 31.15059962,
+        "lng": -81.48892947000002
+      },
+      "color": "#4ECDC4"
+    },
+    {
+      "county": "Toombs",
+      "totalMeetings": 10,
+      "dominantArea": {
+        "name": "Savannah Low Country Area",
+        "meetings": 5
+      },
+      "centerCoordinates": {
+        "lat": 32.21266347000001,
+        "lng": -82.39622668
+      },
+      "color": "#D7BDE2"
+    },
+    {
+      "county": "Paulding",
+      "totalMeetings": 8,
+      "dominantArea": {
+        "name": "West Georgia Area",
+        "meetings": 8
+      },
+      "centerCoordinates": {
+        "lat": 33.8989261625,
+        "lng": -84.77354355000001
+      },
+      "color": "#85C1E9"
+    },
+    {
+      "county": "Bulloch",
+      "totalMeetings": 7,
+      "dominantArea": {
+        "name": "Savannah Low Country Area",
+        "meetings": 7
+      },
+      "centerCoordinates": {
+        "lat": 32.435590114285716,
+        "lng": -81.78509552857145
+      },
+      "color": "#D7BDE2"
+    },
+    {
+      "county": "Butts",
+      "totalMeetings": 7,
+      "dominantArea": {
+        "name": "Southwest Atlanta Area",
+        "meetings": 4
+      },
+      "centerCoordinates": {
+        "lat": 33.22892372857143,
+        "lng": -83.98577782857144
+      },
+      "color": "#85C1E9"
+    },
+    {
+      "county": "Fayette",
+      "totalMeetings": 7,
+      "dominantArea": {
+        "name": "Southwest Atlanta Area",
+        "meetings": 7
+      },
+      "centerCoordinates": {
+        "lat": 33.44835257142857,
+        "lng": -84.53488164285714
+      },
+      "color": "#85C1E9"
+    },
+    {
+      "county": "Wayne",
+      "totalMeetings": 7,
+      "dominantArea": {
+        "name": "Coastal Area",
+        "meetings": 7
+      },
+      "centerCoordinates": {
+        "lat": 31.600249700000003,
+        "lng": -81.8713712
+      },
+      "color": "#4ECDC4"
+    },
+    {
+      "county": "Aiken",
+      "totalMeetings": 6,
+      "dominantArea": {
+        "name": "Central Savannah River Area",
+        "meetings": 6
+      },
+      "centerCoordinates": {
+        "lat": 33.551333016666675,
+        "lng": -81.803288
+      },
+      "color": "#F7DC6F"
+    },
+    {
+      "county": "Lowndes",
+      "totalMeetings": 6,
+      "dominantArea": {
+        "name": "South Georgia Area",
+        "meetings": 6
+      },
+      "centerCoordinates": {
+        "lat": 30.835816249999997,
+        "lng": -83.2799169
+      },
+      "color": "#BB8FCE"
+    },
+    {
+      "county": "Barrow",
+      "totalMeetings": 5,
+      "dominantArea": {
+        "name": "Northeast Georgia Area",
+        "meetings": 4
+      },
+      "centerCoordinates": {
+        "lat": 33.99949529999999,
+        "lng": -83.77225648
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "Cherokee",
+      "totalMeetings": 5,
+      "dominantArea": {
+        "name": "Extreme Northern Area",
+        "meetings": 3
+      },
+      "centerCoordinates": {
+        "lat": 34.71778338,
+        "lng": -84.2315062
+      },
+      "color": "#FF6B6B"
+    },
+    {
+      "county": "Coweta",
+      "totalMeetings": 5,
+      "dominantArea": {
+        "name": "Southwest Atlanta Area",
+        "meetings": 5
+      },
+      "centerCoordinates": {
+        "lat": 33.360649519999996,
+        "lng": -84.69746746
+      },
+      "color": "#85C1E9"
+    },
+    {
+      "county": "Jackson",
+      "totalMeetings": 5,
+      "dominantArea": {
+        "name": "Northeast Georgia Area",
+        "meetings": 5
+      },
+      "centerCoordinates": {
+        "lat": 34.14777868,
+        "lng": -83.54775215999999
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "Union",
+      "totalMeetings": 5,
+      "dominantArea": {
+        "name": "Extreme Northern Area",
+        "meetings": 5
+      },
+      "centerCoordinates": {
+        "lat": 34.8721949,
+        "lng": -83.9607573
+      },
+      "color": "#FF6B6B"
+    },
+    {
+      "county": "Baldwin",
+      "totalMeetings": 4,
+      "dominantArea": {
+        "name": "Piedmont Area",
+        "meetings": 4
+      },
+      "centerCoordinates": {
+        "lat": 33.078453200000006,
+        "lng": -83.227297075
+      },
+      "color": "#F8C471"
+    },
+    {
+      "county": "Bryan",
+      "totalMeetings": 4,
+      "dominantArea": {
+        "name": "Savannah Low Country Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 31.9262941,
+        "lng": -81.30730605
+      },
+      "color": "#D7BDE2"
+    },
+    {
+      "county": "Colquitt",
+      "totalMeetings": 4,
+      "dominantArea": {
+        "name": "South Georgia Area",
+        "meetings": 4
+      },
+      "centerCoordinates": {
+        "lat": 31.1738957,
+        "lng": -83.7832749
+      },
+      "color": "#BB8FCE"
+    },
+    {
+      "county": "Dawson",
+      "totalMeetings": 4,
+      "dominantArea": {
+        "name": "Northeast Georgia Area",
+        "meetings": 4
+      },
+      "centerCoordinates": {
+        "lat": 34.3671205,
+        "lng": -84.04109235
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "Forsyth",
+      "totalMeetings": 4,
+      "dominantArea": {
+        "name": "Northeast Georgia Area",
+        "meetings": 3
+      },
+      "centerCoordinates": {
+        "lat": 34.193769375,
+        "lng": -84.087554575
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "Henry",
+      "totalMeetings": 4,
+      "dominantArea": {
+        "name": "South Atlanta Area",
+        "meetings": 3
+      },
+      "centerCoordinates": {
+        "lat": 33.522250925,
+        "lng": -84.213595625
+      },
+      "color": "#F1948A"
+    },
+    {
+      "county": "Polk",
+      "totalMeetings": 4,
+      "dominantArea": {
+        "name": "West Georgia Area",
+        "meetings": 4
+      },
+      "centerCoordinates": {
+        "lat": 34.00674305,
+        "lng": -85.14892055
+      },
+      "color": "#85C1E9"
+    },
+    {
+      "county": "Rockdale",
+      "totalMeetings": 4,
+      "dominantArea": {
+        "name": "East End Area",
+        "meetings": 4
+      },
+      "centerCoordinates": {
+        "lat": 33.624014675,
+        "lng": -84.0563779
+      },
+      "color": "#98D8C8"
+    },
+    {
+      "county": "Stephens",
+      "totalMeetings": 4,
+      "dominantArea": {
+        "name": "Northeast Georgia Area",
+        "meetings": 4
+      },
+      "centerCoordinates": {
+        "lat": 34.5747395,
+        "lng": -83.3139447
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "Tift",
+      "totalMeetings": 4,
+      "dominantArea": {
+        "name": "South Georgia Area",
+        "meetings": 4
+      },
+      "centerCoordinates": {
+        "lat": 31.4494417,
+        "lng": -83.50851845
+      },
+      "color": "#BB8FCE"
+    },
+    {
+      "county": "Columbia",
+      "totalMeetings": 3,
+      "dominantArea": {
+        "name": "Central Savannah River Area",
+        "meetings": 3
+      },
+      "centerCoordinates": {
+        "lat": 33.50212046666667,
+        "lng": -82.1803984
+      },
+      "color": "#F7DC6F"
+    },
+    {
+      "county": "Crisp",
+      "totalMeetings": 3,
+      "dominantArea": {
+        "name": "South Central Georgia Area",
+        "meetings": 3
+      },
+      "centerCoordinates": {
+        "lat": 31.9691809,
+        "lng": -83.7764775
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "Decatur",
+      "totalMeetings": 3,
+      "dominantArea": {
+        "name": "South Georgia Area",
+        "meetings": 3
+      },
+      "centerCoordinates": {
+        "lat": 30.9049981,
+        "lng": -84.5785119
+      },
+      "color": "#BB8FCE"
+    },
+    {
+      "county": "Douglas",
+      "totalMeetings": 3,
+      "dominantArea": {
+        "name": "West Georgia Area",
+        "meetings": 3
+      },
+      "centerCoordinates": {
+        "lat": 33.7337387,
+        "lng": -84.7189352
+      },
+      "color": "#85C1E9"
+    },
+    {
+      "county": "Gordon",
+      "totalMeetings": 3,
+      "dominantArea": {
+        "name": "Extreme Northern Area",
+        "meetings": 3
+      },
+      "centerCoordinates": {
+        "lat": 34.522468133333334,
+        "lng": -84.94025806666666
+      },
+      "color": "#FF6B6B"
+    },
+    {
+      "county": "Hart",
+      "totalMeetings": 3,
+      "dominantArea": {
+        "name": "Northeast Georgia Area",
+        "meetings": 3
+      },
+      "centerCoordinates": {
+        "lat": 34.3563828,
+        "lng": -82.9367709
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "McIntosh",
+      "totalMeetings": 3,
+      "dominantArea": {
+        "name": "Coastal Area",
+        "meetings": 3
+      },
+      "centerCoordinates": {
+        "lat": 31.393207199999996,
+        "lng": -81.4319903
+      },
+      "color": "#4ECDC4"
+    },
+    {
+      "county": "Thomas",
+      "totalMeetings": 3,
+      "dominantArea": {
+        "name": "South Georgia Area",
+        "meetings": 3
+      },
+      "centerCoordinates": {
+        "lat": 30.8164429,
+        "lng": -83.9883971
+      },
+      "color": "#BB8FCE"
+    },
+    {
+      "county": "Troup",
+      "totalMeetings": 3,
+      "dominantArea": {
+        "name": "Chattahoochee/Flint River Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 33.02895603333334,
+        "lng": -85.04534566666668
+      },
+      "color": "#82E0AA"
+    },
+    {
+      "county": "Upson",
+      "totalMeetings": 3,
+      "dominantArea": {
+        "name": "Southwest Atlanta Area",
+        "meetings": 3
+      },
+      "centerCoordinates": {
+        "lat": 32.8857734,
+        "lng": -84.3278682
+      },
+      "color": "#85C1E9"
+    },
+    {
+      "county": "Walton",
+      "totalMeetings": 3,
+      "dominantArea": {
+        "name": "Northeast Georgia Area",
+        "meetings": 3
+      },
+      "centerCoordinates": {
+        "lat": 33.79536026666667,
+        "lng": -83.70513616666666
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "Washington",
+      "totalMeetings": 3,
+      "dominantArea": {
+        "name": "Piedmont Area",
+        "meetings": 3
+      },
+      "centerCoordinates": {
+        "lat": 32.99522463333333,
+        "lng": -82.8099581
+      },
+      "color": "#F8C471"
+    },
+    {
+      "county": "Appling",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Coastal Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 31.7704635,
+        "lng": -82.3352266
+      },
+      "color": "#4ECDC4"
+    },
+    {
+      "county": "Barnwell",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Central Savannah River Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 33.260508900000005,
+        "lng": -81.37963970000001
+      },
+      "color": "#F7DC6F"
+    },
+    {
+      "county": "Bartow",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Marietta Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 34.1554918,
+        "lng": -84.8167897
+      },
+      "color": "#DDA0DD"
+    },
+    {
+      "county": "Emanuel",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Savannah Low Country Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 32.6076165,
+        "lng": -82.3622842
+      },
+      "color": "#D7BDE2"
+    },
+    {
+      "county": "Fannin",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Extreme Northern Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 34.8630111,
+        "lng": -84.3203266
+      },
+      "color": "#FF6B6B"
+    },
+    {
+      "county": "Gilmer",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Extreme Northern Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 34.6977869,
+        "lng": -84.4823715
+      },
+      "color": "#FF6B6B"
+    },
+    {
+      "county": "Greene",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Northeast Georgia Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 33.5419254,
+        "lng": -83.0941267
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "Harris",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Chattahoochee/Flint River Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 32.8224929,
+        "lng": -84.9542949
+      },
+      "color": "#82E0AA"
+    },
+    {
+      "county": "Liberty",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Coastal Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 31.8491051,
+        "lng": -81.5756842
+      },
+      "color": "#4ECDC4"
+    },
+    {
+      "county": "Lumpkin",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Northeast Georgia Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 34.5291353,
+        "lng": -83.9758317
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "McDuffie",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Central Savannah River Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 33.4922844,
+        "lng": -82.5030187
+      },
+      "color": "#F7DC6F"
+    },
+    {
+      "county": "Newton",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "East End Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 33.5964911,
+        "lng": -83.861757
+      },
+      "color": "#98D8C8"
+    },
+    {
+      "county": "Pickens",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Extreme Northern Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 34.4670741,
+        "lng": -84.4311959
+      },
+      "color": "#FF6B6B"
+    },
+    {
+      "county": "Pike",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Southwest Atlanta Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 33.1029731,
+        "lng": -84.3398999
+      },
+      "color": "#85C1E9"
+    },
+    {
+      "county": "Seminole",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Georgia Region",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 31.0414479,
+        "lng": -84.8805388
+      },
+      "color": "#45B7D1"
+    },
+    {
+      "county": "Sumter",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "South Central Georgia Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 32.0449613,
+        "lng": -84.1808503
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "Walker",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Extreme Northern Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 34.7059444,
+        "lng": -85.2819987
+      },
+      "color": "#FF6B6B"
+    },
+    {
+      "county": "White",
+      "totalMeetings": 2,
+      "dominantArea": {
+        "name": "Northeast Georgia Area",
+        "meetings": 2
+      },
+      "centerCoordinates": {
+        "lat": 34.597612,
+        "lng": -83.7598127
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "Candler",
+      "totalMeetings": 1,
+      "dominantArea": {
+        "name": "Savannah Low Country Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 32.405271,
+        "lng": -82.0587609
+      },
+      "color": "#D7BDE2"
+    },
+    {
+      "county": "Carroll",
+      "totalMeetings": 1,
+      "dominantArea": {
+        "name": "Southwest Atlanta Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 33.5790279,
+        "lng": -85.0696538
+      },
+      "color": "#85C1E9"
+    },
+    {
+      "county": "Catoosa",
+      "totalMeetings": 1,
+      "dominantArea": {
+        "name": "Extreme Northern Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 34.9613136,
+        "lng": -85.2556381
+      },
+      "color": "#FF6B6B"
+    },
+    {
+      "county": "Dodge",
+      "totalMeetings": 1,
+      "dominantArea": {
+        "name": "Piedmont Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 32.2008707,
+        "lng": -83.1813006
+      },
+      "color": "#F8C471"
+    },
+    {
+      "county": "Elbert",
+      "totalMeetings": 1,
+      "dominantArea": {
+        "name": "Northeast Georgia Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 34.0930338,
+        "lng": -82.8461772
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "Floyd",
+      "totalMeetings": 1,
+      "dominantArea": {
+        "name": "West Georgia Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 34.2714419,
+        "lng": -85.1981089
+      },
+      "color": "#85C1E9"
+    },
+    {
+      "county": "Franklin",
+      "totalMeetings": 1,
+      "dominantArea": {
+        "name": "Northeast Georgia Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 34.3450152,
+        "lng": -83.1090645
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "Habersham",
+      "totalMeetings": 1,
+      "dominantArea": {
+        "name": "Northeast Georgia Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 34.6121493,
+        "lng": -83.5232716
+      },
+      "color": "#96CEB4"
+    },
+    {
+      "county": "Haralson",
+      "totalMeetings": 1,
+      "dominantArea": {
+        "name": "West Georgia Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 33.7933584,
+        "lng": -85.1825088
+      },
+      "color": "#85C1E9"
+    },
+    {
+      "county": "Jones",
+      "totalMeetings": 1,
+      "dominantArea": {
+        "name": "Piedmont Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 33.0103946,
+        "lng": -83.5343104
+      },
+      "color": "#F8C471"
+    },
+    {
+      "county": "Lamar",
+      "totalMeetings": 1,
+      "dominantArea": {
+        "name": "Southwest Atlanta Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 33.0612588,
+        "lng": -84.1557557
+      },
+      "color": "#85C1E9"
+    },
+    {
+      "county": "Monroe",
+      "totalMeetings": 1,
+      "dominantArea": {
+        "name": "Piedmont Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 33.0508317,
+        "lng": -83.9462113
+      },
+      "color": "#F8C471"
+    },
+    {
+      "county": "Russell",
+      "totalMeetings": 1,
+      "dominantArea": {
+        "name": "Chattahoochee/Flint River Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 32.4792835,
+        "lng": -84.9971593
+      },
+      "color": "#82E0AA"
+    },
+    {
+      "county": "Tattnall",
+      "totalMeetings": 1,
+      "dominantArea": {
+        "name": "Coastal Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 31.9336679,
+        "lng": -81.9277238
+      },
+      "color": "#4ECDC4"
+    },
+    {
+      "county": "Towns",
+      "totalMeetings": 1,
+      "dominantArea": {
+        "name": "Extreme Northern Area",
+        "meetings": 1
+      },
+      "centerCoordinates": {
+        "lat": 34.931761,
+        "lng": -83.848241
+      },
+      "color": "#FF6B6B"
+    }
+  ],
+  "areas": [
+    {
+      "name": "Midtown Atlanta Area",
+      "color": "#4ECDC4",
+      "meetingCount": 70,
+      "counties": 2
+    },
+    {
+      "name": "Piedmont Area",
+      "color": "#F8C471",
+      "meetingCount": 68,
+      "counties": 8
+    },
+    {
+      "name": "Northeast Georgia Area",
+      "color": "#96CEB4",
+      "meetingCount": 67,
+      "counties": 15
+    },
+    {
+      "name": "West End Area",
+      "color": "#FFEAA7",
+      "meetingCount": 63,
+      "counties": 2
+    },
+    {
+      "name": "East End Area",
+      "color": "#98D8C8",
+      "meetingCount": 47,
+      "counties": 7
+    },
+    {
+      "name": "Southwest Atlanta Area",
+      "color": "#85C1E9",
+      "meetingCount": 39,
+      "counties": 11
+    },
+    {
+      "name": "Savannah Low Country Area",
+      "color": "#D7BDE2",
+      "meetingCount": 36,
+      "counties": 6
+    },
+    {
+      "name": "Extreme Northern Area",
+      "color": "#FF6B6B",
+      "meetingCount": 33,
+      "counties": 10
+    },
+    {
+      "name": "North Atlanta Area",
+      "color": "#45B7D1",
+      "meetingCount": 32,
+      "counties": 3
+    },
+    {
+      "name": "Marietta Area",
+      "color": "#DDA0DD",
+      "meetingCount": 32,
+      "counties": 4
+    },
+    {
+      "name": "South Georgia Area",
+      "color": "#BB8FCE",
+      "meetingCount": 32,
+      "counties": 6
+    },
+    {
+      "name": "Central Savannah River Area",
+      "color": "#F7DC6F",
+      "meetingCount": 28,
+      "counties": 5
+    },
+    {
+      "name": "Greater Savannah Area",
+      "color": "#FF6B6B",
+      "meetingCount": 25,
+      "counties": 3
+    },
+    {
+      "name": "Coastal Area",
+      "color": "#4ECDC4",
+      "meetingCount": 25,
+      "counties": 6
+    },
+    {
+      "name": "South Atlanta Area",
+      "color": "#F1948A",
+      "meetingCount": 23,
+      "counties": 4
+    },
+    {
+      "name": "West Georgia Area",
+      "color": "#85C1E9",
+      "meetingCount": 20,
+      "counties": 7
+    },
+    {
+      "name": "Chattahoochee/Flint River Area",
+      "color": "#82E0AA",
+      "meetingCount": 20,
+      "counties": 4
+    },
+    {
+      "name": "South Central Georgia Area",
+      "color": "#96CEB4",
+      "meetingCount": 5,
+      "counties": 2
+    },
+    {
+      "name": "Georgia Region",
+      "color": "#45B7D1",
+      "meetingCount": 4,
+      "counties": 3
+    },
+    {
+      "name": "Reuniones",
+      "color": "#FFEAA7",
+      "meetingCount": 2,
+      "counties": 1
+    },
+    {
+      "name": "Decatur Area",
+      "color": "#DDA0DD",
+      "meetingCount": 1,
+      "counties": 1
+    }
+  ],
+  "totals": {
+    "totalCounties": 86,
+    "totalMeetings": 672,
+    "totalAreas": 21,
+    "countiesWithCoordinates": 86
+  }
+}
